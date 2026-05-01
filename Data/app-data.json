@@ -1,0 +1,617 @@
+{
+    "DisabilityUsers": [
+        {
+            "FullName": "user",
+            "Age": 27,
+            "Address": "Nasr City, Cairo",
+            "DisabilityType": "Mobility",
+            "Gender": "Female",
+            "FavoritePlaceOwnerIds": [],
+            "AccountType": "DisabilityUser",
+            "Id": "f6b131b2-c106-440b-9cd3-cd36be3298b6",
+            "Username": "user",
+            "Password": "1234"
+        },
+        {
+            "FullName": "maram mohamed",
+            "Age": 19,
+            "Address": "mansoura",
+            "DisabilityType": "Mobility",
+            "Gender": "Female",
+            "FavoritePlaceOwnerIds": [],
+            "AccountType": "DisabilityUser",
+            "Id": "442ac50d-8d4c-4ad4-aa45-6091c1cd8895",
+            "Username": "maramdiab",
+            "Password": "123456"
+        }
+    ],
+    "PlaceOwners": [
+        {
+            "OwnerName": "Hassan ElKhalili",
+            "Place": {
+                "PlaceName": "The Chef",
+                "Address": "Mansoura, Egypt",
+                "Category": "Restaurant",
+                "Description": "Modern restaurant with multiple accessibility services.",
+                "Features": [
+                    "WheelchairRamp",
+                    "WheelchairAvailable",
+                    "AccessibleRestroom",
+                    "AccessibleParking",
+                    "PriorityQueue",
+                    "LowerCounters"
+                ]
+            },
+            "AccountType": "PlaceOwner",
+            "Id": "758f0a77-2073-470f-839b-c1dab1150b01",
+            "Username": "place1",
+            "Password": "1234"
+        },
+        {
+            "OwnerName": "Salma Fathy",
+            "Place": {
+                "PlaceName": "La Dolce Vita Cafe",
+                "Address": "Mansoura, Egypt",
+                "Category": "Cafe",
+                "Description": "Inclusive cafe with guidance services and quiet spaces.",
+                "Features": [
+                    "AudioGuidance",
+                    "TactilePaths",
+                    "BrailleMenus",
+                    "QuietArea",
+                    "CompanionAssistance"
+                ]
+            },
+            "AccountType": "PlaceOwner",
+            "Id": "8d54ffdf-a8d9-4301-a4b1-38ea85a6d440",
+            "Username": "place2",
+            "Password": "1234"
+        },
+        {
+            "OwnerName": "Mansoura Public Library",
+            "Place": {
+                "PlaceName": "Mansoura Misr Public Library",
+                "Address": "Mansoura, El Mashaya El Sofleya",
+                "Category": "Library",
+                "Description": "Inclusive cultural center providing educational and recreational services fully accessible to all groups.",
+                "Features": [
+                    "WheelchairRamp",
+                    "Elevator",
+                    "AccessibleRestroom",
+                    "QuietArea",
+                    "CompanionAssistance",
+                    "AudioGuidance",
+                    "TactilePaths",
+                    "BrailleMenus",
+                    "WideEntrances"
+                ]
+            },
+            "AccountType": "PlaceOwner",
+            "Id": "9e54ffdf-a8d9-4301-a4b1-38ea85a6d441",
+            "Username": "place3",
+            "Password": "1234"
+        },
+        {
+            "OwnerName": "Ramada Mangement",
+            "Place": {
+                "PlaceName": "Ramada Hotel Mansoura",
+                "Address": "Mansoura, Republic St",
+                "Category": "Hotel",
+                "Description": "Inclusive Historical hotel offering accessible rooms and elevator access to all floors.",
+                "Features": [
+                    "WheelchairRamp",
+                    "Elevator",
+                    "AccessibleRestroom",
+                    "AccessibleParking",
+                    "WideEntrances",
+                    "CompanionAssistance"
+                ]
+            },
+            "AccountType": "PlaceOwner",
+            "Id": "3b54ffdf-a8d9-4301-a4b1-38ea85a6d444",
+            "Username": "place4",
+            "Password": "1234"
+        },
+        {
+            "OwnerName": "Faculty Administration",
+            "Place": {
+                "PlaceName": "Faculty of Computer and Information - Mansoura University",
+                "Address": "Mansoura, Mansoura University Campus",
+                "Category": "University",
+                "Description": "Inclusive Educational building equipped with ramps and elevators for students with disabilities.",
+                "Features": [
+                    "WheelchairRamp",
+                    "Elevator",
+                    "AccessibleRestroom",
+                    "WideEntrances",
+                    "LowerCounters"
+                ]
+            },
+            "AccountType": "PlaceOwner",
+            "Id": "9e54ffdf-a8d9-4301-a4b1-38ea85a6d441",
+            "Username": "place5",
+            "Password": "1235"
+        },
+        {
+            "OwnerName": "Ehab Foda",
+            "Place": {
+                "PlaceName": "AL-Hiwar Sporting Club",
+                "Address": "Mansoura, El Mashaya El Sofleya",
+                "Category": "Club",
+                "Description": "Inclusive social and sporting club with accessible entrances and designated seating areas.",
+                "Features": [
+                    "WheelchairRamp",
+                    "AccessibleParking",
+                    "CompanionAssistance",
+                    "PriorityQueue",
+                    "WideEntrances"
+                ]
+            },
+            "AccountType": "PlaceOwner",
+            "Id": "1c54ffdf-a8d9-4301-a4b1-38ea85a6d441",
+            "Username": "place6",
+            "Password": "1237"
+        },
+        {
+            "OwnerName": "Mansoura University Hospitals",
+            "Place": {
+                "PlaceName": "Mansoura University Childern's Hodpital (MUCH)",
+                "Address": "Mansoura University Campus, Jihan St ",
+                "Category": "Hospital",
+                "Description": "Inclusive specialized pediatric hospital with full accessibility including ramps, elevators, and wide clinics.",
+                "Features": [
+                    "WheelchairRamp",
+                    "AccessibleRestroom",
+                    "CompanionAssistance",
+                    "PriorityQueue",
+                    "WideEntrances",
+                    "Elevator"
+                ]
+            },
+            "AccountType": "PlaceOwner",
+            "Id": "6d54ffdf-a8d9-4301-a4b1-38ea85a6d446",
+            "Username": "place7",
+            "Password": "12345"
+        },
+        {
+            "OwnerName": "Ahmed El Saady",
+            "Place": {
+                "PlaceName": "Buffalo Burger",
+                "Address": "Mansoura, El Mashaya El Sofleya ",
+                "Category": "Restaurant",
+                "Description": "Inclusive popular burger chain with easy ground-floor access and fast service.",
+                "Features": [
+                    "WheelchairRamp",
+                    "AccessibleRestroom",
+                    "HomeService",
+                    "PriorityQueue",
+                    "WideEntrances"
+                ]
+            },
+            "AccountType": "PlaceOwner",
+            "Id": "5e54ffdf-a8d9-4301-a4b1-38ea85a6d445",
+            "Username": "place8",
+            "Password": "123451"
+        },
+        {
+            "OwnerName": "Maged Sabry",
+            "Place": {
+                "PlaceName": "Espresso Lab",
+                "Address": "Mansoura, Canal El Suez St",
+                "Category": "Cafe",
+                "Description": "Inclusive modern  specialty coffee shop with a quiet environment suitable for study.",
+                "Features": [
+                    "WheelchairRamp",
+                    "QuietArea",
+                    "HomeService",
+                    "LowerCounters",
+                    "WideEntrances"
+                ]
+            },
+            "AccountType": "PlaceOwner",
+            "Id": "4b54ffdf-a8d9-4301-a4b1-38ea85a6d444",
+            "Username": "place9",
+            "Password": "1234567"
+        },
+        {
+            "OwnerName": "Yassin Mansour",
+            "Place": {
+                "PlaceName": "McDonald's Egypt",
+                "Address": "Mansoura, El Mashaya El Sofleya",
+                "Category": "Restaurant",
+                "Description": "Inclusive fast food restaurant with international accessibility standards and kids area.",
+                "Features": [
+                    "WheelchairRamp",
+                    "AccessibleRestroom",
+                    "HomeService",
+                    "PriorityQueue",
+                    "WideEntrances"
+                ]
+            },
+            "AccountType": "PlaceOwner",
+            "Id": "2f54ffdf-a8d9-4301-a4b1-38ea85a6d442",
+            "Username": "place10",
+            "Password": "12345678"
+        },
+        {
+            "OwnerName": "University Plaza Management",
+            "Place": {
+                "PlaceName": "University Plaza Mall",
+                "Address": "Mansoura, Hay El Gamea St",
+                "Category": "Mall",
+                "Description": "Inclusive premier shopping destination owned by Mansoura University, featuring full accessibility .",
+                "Features": [
+                    "WheelchairRamp",
+                    "AccessibleRestroom",
+                    "Elevator",
+                    "AccessibleParking",
+                    "WideEntrances"
+                ]
+            },
+            "AccountType": "PlaceOwner",
+            "Id": "3d54ffdf-a8d9-4301-a4b1-38ea85a6d443",
+            "Username": "place11",
+            "Password": "123456789"
+        },
+        {
+            "OwnerName": "Mohamed El Abar",
+            "Place": {
+                "PlaceName": "Costa Coffee",
+                "Address": "Mansoura, El Mashaya El Sofleya",
+                "Category": "Cafe",
+                "Description": "Inclusive international coffee chain that supports inclusive services including Braille menus for visually imparied guests.",
+                "Features": [
+                    "WheelchairRamp",
+                    "BrailleMenus",
+                    "AudioGuidance",
+                    "CompanionAssistance",
+                    "WideEntrances"
+                ]
+            },
+            "AccountType": "PlaceOwner",
+            "Id": "0d54ffdf-a8d9-4301-a4b1-38ea85a6d440",
+            "Username": "place12",
+            "Password": "12345670"
+        },
+        {
+            "OwnerName": "Galaxy Cinema Management",
+            "Place": {
+                "PlaceName": "Galaxy Cinema - University Plaza",
+                "Address": "Mansoura, University Plaza Mall, Hay El Gamea St",
+                "Category": "Cinema",
+                "Description": "Inclusive modern cinema complex with multiple screens, featuring elexator access and dedicated seating for wheelchair users.",
+                "Features": [
+                    "WheelchairRamp",
+                    "AccessibleRestroom",
+                    "Elevator",
+                    "PriorityQueue",
+                    "WideEntrances",
+                    "CompanionAssistance"
+                ]
+            },
+            "AccountType": "PlaceOwner",
+            "Id": "7f54ffdf-a8d9-4301-a4b1-38ea85a6d447",
+            "Username": "place13",
+            "Password": "123456700"
+        },
+        {
+            "OwnerName": "Dr: Ahmed El Mekawy",
+            "Place": {
+                "PlaceName": "Al-Khair Hospital",
+                "Address": "Mansoura, El Mashaya El Sofleya",
+                "Category": "Hospital",
+                "Description": "Inclusive private hospital providing various medical services with accessible elevators and emergency ramps.",
+                "Features": [
+                    "WheelchairRamp",
+                    "AccessibleRestroom",
+                    "Elevator",
+                    "PriorityQueue",
+                    "WideEntrances",
+                    "AccessibleParking"
+                ]
+            },
+            "AccountType": "PlaceOwner",
+            "Id": "0a54ffdf-a8d9-4301-a4b1-38ea85a6d441",
+            "Username": "place14",
+            "Password": "12345673"
+        },
+        {
+            "OwnerName": "Yassin Mansour",
+            "Place": {
+                "PlaceName": "Metro Market",
+                "Address": "Mansoura, El Mashaya El Sofleya",
+                "Category": "Supermarket",
+                "Description": "Inclusive premium supermarket chain providing a wide range of products with organized aisles and ground-floor accessibility.",
+                "Features": [
+                    "WheelchairRamp",
+                    "AccessibleParking",
+                    "HomeService",
+                    "PriorityQueue",
+                    "WideEntrances"
+                ]
+            },
+            "AccountType": "PlaceOwner",
+            "Id": "6a54ffdf-a8d9-4301-a4b1-38ea85a6d446",
+            "Username": "place15",
+            "Password": "12345688"
+        },
+        {
+            "OwnerName": "Hesham Ezz El Arab ",
+            "Place": {
+                "PlaceName": "CIB - Commercial International Bank",
+                "Address": "Mansoura, El Mashaya El Sofleya",
+                "Category": "Bank",
+                "Description": "Inclusive leading private sector bank with international standers for accessibility and digital banking services.",
+                "Features": [
+                    "WheelchairRamp",
+                    "Elevator",
+                    "AccessibleParking",
+                    "PriorityQueue",
+                    "WideEntrances",
+                    "TactilePaths"
+                ]
+            },
+            "AccountType": "PlaceOwner",
+            "Id": "3c54ffdf-a8d9-4301-a4b1-38ea85a6d433",
+            "Username": "place16",
+            "Password": "12345677"
+        },
+        {
+            "OwnerName": "Hesham Okasha",
+            "Place": {
+                "PlaceName": "Alahli Bank",
+                "Address": "Mansoura, Canal El Suez St",
+                "Category": "Bank",
+                "Description": "Inclusive modern bank branch with street-level ATM access and spacious customer service areas.",
+                "Features": [
+                    "WheelchairRamp",
+                    "LowerCounters",
+                    "AudioGuidance",
+                    "PriorityQueue",
+                    "WideEntrances"
+                ]
+            },
+            "AccountType": "PlaceOwner",
+            "Id": "9b54ffdf-a8d9-4301-a4b1-38ea85a6d449",
+            "Username": "place17",
+            "Password": "12345699"
+        },
+        {
+            "OwnerName": "Mohamed El Saei",
+            "Place": {
+                "PlaceName": "Golden Gym",
+                "Address": "Mansoura, El Mashaya El Sofleya",
+                "Category": "Gym",
+                "Description": "Inclusive professional fitness center featuring high-quality equipment and spacious training areas.",
+                "Features": [
+                    "WheelchairRamp",
+                    "AccessibleRestroom",
+                    "Elevator",
+                    "CompanionAssistance",
+                    "WideEntrances"
+                ]
+            },
+            "AccountType": "PlaceOwner",
+            "Id": "5f54ffdf-a8d9-4301-a4b1-38ea85a6d455",
+            "Username": "place18",
+            "Password": "12345666"
+        },
+        {
+            "OwnerName": "Mohsen Rabie",
+            "Place": {
+                "PlaceName": "Bremier Restaurant & Cafe",
+                "Address": "Mansoura, El Mashaya El Sofleya",
+                "Category": "Restaurant",
+                "Description": "Inclusive high-end restaurant and cafe offering a veriety of cuisines with a great view and accessible facilities.",
+                "Features": [
+                    "WheelchairRamp",
+                    "AccessibleRestroom",
+                    "Elevator",
+                    "BrailleMenus",
+                    "CompanionAssistance",
+                    "WideEntrances"
+                ]
+            },
+            "AccountType": "PlaceOwner",
+            "Id": "0b54ffdf-a8d9-4301-a4b1-38ea85a6d400",
+            "Username": "place19",
+            "Password": "12345555"
+        },
+        {
+            "OwnerName": "Tarek Abd EL Hady",
+            "Place": {
+                "PlaceName": "Geziret El Ward Sporting Club",
+                "Address": "Mansoura, El Mashaya El Sofleya",
+                "Category": "Club",
+                "Description": "Inclusive premier social and sporting club in Mansoura with spacious outdoor areas, riverside views, and accessible pathways for all members.",
+                "Features": [
+                    "WheelchairRamp",
+                    "AccessibleRestroom",
+                    "AccessibleParking",
+                    "Elevator",
+                    "WideEntrances",
+                    "CompanionAssistance"
+                ]
+            },
+            "AccountType": "PlaceOwner",
+            "Id": "1a54ffdf-a8d9-4301-a4b1-38ea85a6d411",
+            "Username": "place20",
+            "Password": "12344444"
+        }
+
+    ],
+    "Reviews": [
+        {
+            "Id": "2d6e1ce8-7a2f-4ca6-9fe1-86d114d8b1bf",
+            "UserId": "f6b131b2-c106-440b-9cd3-cd36be3298b6",
+            "PlaceOwnerId": "758f0a77-2073-470f-839b-c1dab1150b01",
+            "Rating": 5,
+            "Comment": "Very accessible and comfortable for wheelchair users.",
+            "CreatedAt": "2026-04-20T18:30:00Z"
+        },
+
+        {
+            "Id": "1d6e1ce8-7a2f-4ca6-9fe1-86d114d8b1bf",
+            "UserId": "c6b131b2-c106-440b-9cd3-cd36be3298b8",
+            "PlaceOwnerId": "1a54ffdf-a8d9-4301-a4b1-38ea85a6d411",
+            "Rating": 3.5,
+            "Comment": "Very accessible and comfortable for wheelchair users but so busy.",
+            "CreatedAt": "2026-04-20T18:30:00Z"
+        },
+        {
+            "Id": "4d6e1ce8-7a2f-4ca6-9fe1-86d114d8b1bf",
+            "UserId": "a6b131b2-c106-440b-9cd3-cd36be3298b3",
+            "PlaceOwnerId": "0b54ffdf-a8d9-4301-a4b1-38ea85a6d400",
+            "Rating": 5,
+            "Comment": "Very Delicious and comfortable for wheelchair users.",
+            "CreatedAt": "2026-04-20T18:30:00Z"
+        },
+        {
+            "Id": "2d6e1ce8-7a2f-4ca6-9fe1-86d114d8b1bf",
+            "UserId": "f6b131b2-c106-440b-9cd3-cd36be3298b6",
+            "PlaceOwnerId": "5f54ffdf-a8d9-4301-a4b1-38ea85a6d455",
+            "Rating": 4.5,
+            "Comment": "Very accessible and comfortable for wheelchair users.",
+            "CreatedAt": "2026-04-20T18:30:00Z"
+        },
+        {
+            "Id": "4d6e1ce8-7a2f-4ca6-9fe1-86d114d8b1bf",
+            "UserId": "e6b131b2-c106-440b-9cd3-cd36be3298b0",
+            "PlaceOwnerId": "9b54ffdf-a8d9-4301-a4b1-38ea85a6d449",
+            "Rating": 4,
+            "Comment": "Very accessible and comfortable for wheelchair users.",
+            "CreatedAt": "2026-04-20T18:30:00Z"
+        },
+        {
+            "Id": "5d6e1ce8-7a2f-4ca6-9fe1-86d114d8b1bd",
+            "UserId": "a6b131b2-c106-440b-9cd3-cd36be3298b9",
+            "PlaceOwnerId": "3c54ffdf-a8d9-4301-a4b1-38ea85a6d433",
+            "Rating": 4.5,
+            "Comment": "Very accessible and comfortable for wheelchair users.",
+            "CreatedAt": "2026-04-20T18:30:00Z"
+        },
+        {
+            "Id": "6d6e1ce8-7a2f-4ca6-9fe1-86d114d8b1be",
+            "UserId": "b6b131b2-c106-440b-9cd3-cd36be3298b2",
+            "PlaceOwnerId": "6a54ffdf-a8d9-4301-a4b1-38ea85a6d446",
+            "Rating": 5,
+            "Comment": "Very accessible and comfortable for wheelchair users.",
+            "CreatedAt": "2026-04-20T18:30:00Z"
+        },
+        {
+            "Id": "7d6e1ce8-7a2f-4ca6-9fe1-86d114d8b1bc",
+            "UserId": "e6b131b2-c106-440b-9cd3-cd36be3298b1",
+            "PlaceOwnerId": "0a54ffdf-a8d9-4301-a4b1-38ea85a6d441",
+            "Rating": 5,
+            "Comment": "Very accessible and comfortable for wheelchair users.",
+            "CreatedAt": "2026-04-20T18:30:00Z"
+        },
+        {
+            "Id": "8d6e1ce8-7a2f-4ca6-9fe1-86d114d8b1bb",
+            "UserId": "a6b131b2-c106-440b-9cd3-cd36be3298b2",
+            "PlaceOwnerId": "7f54ffdf-a8d9-4301-a4b1-38ea85a6d447",
+            "Rating": 3,
+            "Comment": "Very accessible and comfortable for wheelchair users.",
+            "CreatedAt": "2026-04-20T18:30:00Z"
+        },
+        {
+            "Id": "9d6e1ce8-7a2f-4ca6-9fe1-86d114d8b1be",
+            "UserId": "b6b131b2-c106-440b-9cd3-cd36be3298b3",
+            "PlaceOwnerId": "0d54ffdf-a8d9-4301-a4b1-38ea85a6d440",
+            "Rating": 2.5,
+            "Comment": "Very accessible and comfortable for wheelchair users.",
+            "CreatedAt": "2026-04-20T18:30:00Z"
+        },
+        {
+            "Id": "1d6e1ce8-7a2f-4ca6-9fe1-86d114d8b1bf",
+            "UserId": "e6b131b2-c106-440b-9cd3-cd36be3298b5",
+            "PlaceOwnerId": "3d54ffdf-a8d9-4301-a4b1-38ea85a6d443",
+            "Rating": 4.5,
+            "Comment": "Very accessible and comfortable for wheelchair users.",
+            "CreatedAt": "2026-04-20T18:30:00Z"
+        },
+        {
+            "Id": "2d6e1ce8-7a2f-4ca6-9fe1-86d114d8b1bb",
+            "UserId": "b6b131b2-c106-440b-9cd3-cd36be3298b6",
+            "PlaceOwnerId": "2f54ffdf-a8d9-4301-a4b1-38ea85a6d442",
+            "Rating": 2,
+            "Comment": "Very accessible and comfortable for wheelchair users.",
+            "CreatedAt": "2026-04-20T18:30:00Z"
+        },
+        {
+            "Id": "3d6e1ce8-7a2f-4ca6-9fe1-86d114d8b1bf",
+            "UserId": "a6b131b2-c106-440b-9cd3-cd36be3298b7",
+            "PlaceOwnerId": "4b54ffdf-a8d9-4301-a4b1-38ea85a6d444",
+            "Rating": 4.5,
+            "Comment": "Very accessible and comfortable for wheelchair users.",
+            "CreatedAt": "2026-04-20T18:30:00Z"
+        },
+        {
+            "Id": "4d6e1ce8-7a2f-4ca6-9fe1-86d114d8b1ba",
+            "UserId": "a6b131b2-c106-440b-9cd3-cd36be3298b8",
+            "PlaceOwnerId": "5e54ffdf-a8d9-4301-a4b1-38ea85a6d445",
+            "Rating": 4,
+            "Comment": "Very accessible and comfortable for wheelchair users.",
+            "CreatedAt": "2026-04-20T18:30:00Z"
+        },
+        {
+            "Id": "5d6e1ce8-7a2f-4ca6-9fe1-86d114d8b1ba",
+            "UserId": "a6b131b2-c106-440b-9cd3-cd36be3298b9",
+            "PlaceOwnerId": "6d54ffdf-a8d9-4301-a4b1-38ea85a6d446",
+            "Rating": 3.5,
+            "Comment": "Very accessible and comfortable for wheelchair users.",
+            "CreatedAt": "2026-04-20T18:30:00Z"
+        },
+        {
+            "Id": "6d6e1ce8-7a2f-4ca6-9fe1-86d114d8b1bf",
+            "UserId": "c6b131b2-c106-440b-9cd3-cd36be3298b0",
+            "PlaceOwnerId": "1c54ffdf-a8d9-4301-a4b1-38ea85a6d441",
+            "Rating": 3,
+            "Comment": "Very accessible and comfortable for wheelchair users.",
+            "CreatedAt": "2026-04-20T18:30:00Z"
+        },
+        {
+            "Id": "7d6e1ce8-7a2f-4ca6-9fe1-86d114d8b1bd",
+            "UserId": "d6b131b2-c106-440b-9cd3-cd36be3298b1",
+            "PlaceOwnerId": "9e54ffdf-a8d9-4301-a4b1-38ea85a6d441",
+            "Rating": 5,
+            "Comment": "Very accessible and comfortable for wheelchair users.",
+            "CreatedAt": "2026-04-20T18:30:00Z"
+        },
+        {
+            "Id": "8d6e1ce8-7a2f-4ca6-9fe1-86d114d8b1bf",
+            "UserId": "f6b131b2-c106-440b-9cd3-cd36be3298b2",
+            "PlaceOwnerId": "3b54ffdf-a8d9-4301-a4b1-38ea85a6d444",
+            "Rating": 3,
+            "Comment": "Very accessible and comfortable for wheelchair users.",
+            "CreatedAt": "2026-04-20T18:30:00Z"
+        },
+        {
+            "Id": "9d6e1ce8-7a2f-4ca6-9fe1-86d114d8b1ba",
+            "UserId": "c6b131b2-c106-440b-9cd3-cd36be3298b3",
+            "PlaceOwnerId": "9e54ffdf-a8d9-4301-a4b1-38ea85a6d441",
+            "Rating": 3.5,
+            "Comment": "Very accessible and comfortable for wheelchair users.",
+            "CreatedAt": "2026-04-20T18:30:00Z"
+        },
+        {
+            "Id": "0d6e1ce8-7a2f-4ca6-9fe1-86d114d8b1bf",
+            "UserId": "a6b131b2-c106-440b-9cd3-cd36be3298b4",
+            "PlaceOwnerId": "8d54ffdf-a8d9-4301-a4b1-38ea85a6d440",
+            "Rating": 1.5,
+            "Comment": "Very accessible and comfortable for wheelchair users.",
+            "CreatedAt": "2026-04-20T18:30:00Z"
+        }
+
+        
+       
+
+
+    
+    
+
+
+
+    ]
+    
+}
